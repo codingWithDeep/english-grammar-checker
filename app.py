@@ -586,7 +586,7 @@ st.markdown(
 
     <div class="made-by">
         Built with 💜 by
-        <span>CodingWithDee</span>
+        <span>CodingWithDeep</span>
     </div>
     """,
 
