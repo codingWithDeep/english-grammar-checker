@@ -451,7 +451,7 @@ st.markdown(
 
 
 # OpenRouter API key
-API_KEY = st.secrets["OPENROUTER_API_KEY"]
+API_KEY = st.secrets["API_KEY"]
 
 
 # User input
